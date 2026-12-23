@@ -6,7 +6,7 @@
 
 > 🎓 Projekty z przedmiotu **Podstawy sieci neuronowych** (Politechnika Wrocławska)
 
-Dwa projekty klasyfikacji binarnej, zrobione w parze: Franciszek Pora i Jakub Konieczko.
+Dwa projekty klasyfikacji binarnej, zrobione w parze: Franciszek Pora i [Jakub Konieczko](https://github.com/kvb1x). Jakub zajmował się głównie siecią płytką.
 
 ## 🗂️ Co jest w środku
 

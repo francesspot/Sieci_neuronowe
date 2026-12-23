@@ -6,7 +6,7 @@
 
 > 🎓 Projects for the course **Podstawy sieci neuronowych** (Introduction to Neural Networks, Wrocław University of Science and Technology)
 
-Two binary classification projects made in a pair: Franciszek Pora and Jakub Konieczko. The notebooks are in Polish.
+Two binary classification projects made in a pair: Franciszek Pora and [Jakub Konieczko](https://github.com/kvb1x). Jakub worked mainly on the shallow network. The notebooks are in Polish.
 
 ## 🗂️ What's inside
 
