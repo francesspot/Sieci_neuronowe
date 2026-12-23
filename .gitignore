@@ -1,0 +1,23 @@
+# środowiska i edytory
+.venv*/
+.idea/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+
+# stare wersje i logi
+_stare/
+*.log
+
+# dane
+Siec_gleboka/CIFAKE/
+*.npz
+Siec_plytka/data/
+Siec_plytka/report/
+Siec_plytka/outputs/defense_tech_classification_audit.csv
+
+# wykresy zapisywane przez notatnik (są w nim widoczne)
+Siec_gleboka/*.png
+
+# modele, których notatnik nie używa
+Siec_gleboka/*_przes.*

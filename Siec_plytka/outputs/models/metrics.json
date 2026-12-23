@@ -1,0 +1,305 @@
+{
+  "test": {
+    "dummy": {
+      "accuracy": 0.7638888888888888,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_macro": 0.4330708661417323,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          55,
+          0
+        ],
+        [
+          17,
+          0
+        ]
+      ]
+    },
+    "decision_tree": {
+      "accuracy": 0.8333333333333334,
+      "precision": 0.6,
+      "recall": 0.8823529411764706,
+      "f1_macro": 0.7983193277310925,
+      "roc_auc": 0.881283422459893,
+      "confusion_matrix": [
+        [
+          45,
+          10
+        ],
+        [
+          2,
+          15
+        ]
+      ]
+    },
+    "gaussian_nb": {
+      "accuracy": 0.7916666666666666,
+      "precision": 0.5384615384615384,
+      "recall": 0.8235294117647058,
+      "f1_macro": 0.751323969606263,
+      "roc_auc": 0.8176470588235294,
+      "confusion_matrix": [
+        [
+          43,
+          12
+        ],
+        [
+          3,
+          14
+        ]
+      ]
+    },
+    "mlp": {
+      "accuracy": 0.8888888888888888,
+      "precision": 0.9090909090909091,
+      "recall": 0.5882352941176471,
+      "f1_macro": 0.8226600985221675,
+      "roc_auc": 0.8962566844919787,
+      "confusion_matrix": [
+        [
+          54,
+          1
+        ],
+        [
+          7,
+          10
+        ]
+      ]
+    }
+  },
+  "cv_train": {
+    "dummy": {
+      "strategy": "most_frequent",
+      "cv_f1_macro_mean": 0.42835534667639036,
+      "cv_f1_macro_std": 0.011116148225172024,
+      "cv_roc_auc_mean": 0.5
+    },
+    "decision_tree": {
+      "max_depth": 2,
+      "min_samples_leaf": 5,
+      "cv_f1_macro_mean": 0.8160828160828162,
+      "cv_f1_macro_std": 0.06250597840199576,
+      "cv_roc_auc_mean": 0.8543795490905914
+    },
+    "gaussian_nb": {
+      "cv_f1_macro_mean": 0.8502830502830503,
+      "cv_f1_macro_std": 0.00602794991620897,
+      "cv_roc_auc_mean": 0.9196643569708586
+    },
+    "mlp": {
+      "solver": "adam",
+      "alpha": 0.01,
+      "cv_f1_macro_mean": 0.9039949039949041,
+      "cv_f1_macro_std": 0.07300646419244185,
+      "cv_roc_auc_mean": 0.9747604304879847
+    }
+  },
+  "mlp_cv_grid": [
+    {
+      "solver": "lbfgs",
+      "alpha": 0.01,
+      "cv_f1_macro_mean": 0.8864124864124864,
+      "cv_f1_macro_std": 0.050717090353882985,
+      "cv_roc_auc_mean": 0.9768538994545186
+    },
+    {
+      "solver": "lbfgs",
+      "alpha": 0.1,
+      "cv_f1_macro_mean": 0.8864124864124864,
+      "cv_f1_macro_std": 0.050717090353882985,
+      "cv_roc_auc_mean": 0.9737674797014323
+    },
+    {
+      "solver": "lbfgs",
+      "alpha": 1.0,
+      "cv_f1_macro_mean": 0.8864124864124864,
+      "cv_f1_macro_std": 0.050717090353882985,
+      "cv_roc_auc_mean": 0.9838714433141678
+    },
+    {
+      "solver": "lbfgs",
+      "alpha": 5.0,
+      "cv_f1_macro_mean": 0.8669578669578669,
+      "cv_f1_macro_std": 0.031015148651552932,
+      "cv_roc_auc_mean": 0.9751827826647229
+    },
+    {
+      "solver": "adam",
+      "alpha": 0.01,
+      "cv_f1_macro_mean": 0.9039949039949041,
+      "cv_f1_macro_std": 0.07300646419244185,
+      "cv_roc_auc_mean": 0.9747604304879847
+    },
+    {
+      "solver": "adam",
+      "alpha": 0.1,
+      "cv_f1_macro_mean": 0.8864124864124864,
+      "cv_f1_macro_std": 0.050717090353882985,
+      "cv_roc_auc_mean": 0.9712516585581601
+    },
+    {
+      "solver": "adam",
+      "alpha": 1.0,
+      "cv_f1_macro_mean": 0.8864124864124864,
+      "cv_f1_macro_std": 0.050717090353882985,
+      "cv_roc_auc_mean": 0.9751827826647229
+    },
+    {
+      "solver": "adam",
+      "alpha": 5.0,
+      "cv_f1_macro_mean": 0.8864124864124864,
+      "cv_f1_macro_std": 0.050717090353882985,
+      "cv_roc_auc_mean": 0.9779839031129022
+    }
+  ],
+  "mlp_training": {
+    "n_inputs": 29,
+    "n_parameters": 497,
+    "n_train_rows": 120,
+    "n_iter": 680,
+    "final_loss": 0.05237471509035217,
+    "train_accuracy": 0.9916666666666667,
+    "train_f1_macro": 0.9890099825991391
+  },
+  "mlp_seed_stability": {
+    "accuracy": {
+      "mean": 0.8911111111111113,
+      "std": 0.016206807822747717,
+      "min": 0.8611111111111112,
+      "max": 0.9166666666666666
+    },
+    "precision": {
+      "mean": 0.8668686378980496,
+      "std": 0.06093521109465675,
+      "min": 0.75,
+      "max": 1.0
+    },
+    "recall": {
+      "mean": 0.6435294117647059,
+      "std": 0.08008363681155939,
+      "min": 0.47058823529411764,
+      "max": 0.8235294117647058
+    },
+    "f1_macro": {
+      "mean": 0.8326892113127932,
+      "std": 0.029240070210515657,
+      "min": 0.7653194263363755,
+      "max": 0.8844919786096257
+    },
+    "roc_auc": {
+      "mean": 0.8938395721925133,
+      "std": 0.0280422348207987,
+      "min": 0.8106951871657754,
+      "max": 0.9390374331550801
+    }
+  },
+  "mlp_permutation_importance": [
+    {
+      "feature": "technology",
+      "importance_mean": 0.11154162683977437,
+      "importance_std": 0.03447264911197502
+    },
+    {
+      "feature": "cb_startup_count",
+      "importance_mean": 0.06910840647906034,
+      "importance_std": 0.03983922578798503
+    },
+    {
+      "feature": "cb_startup_count_lag1",
+      "importance_mean": 0.04925508203437589,
+      "importance_std": 0.023855458053179245
+    },
+    {
+      "feature": "cb_funding_rounds",
+      "importance_mean": 0.04423303288406796,
+      "importance_std": 0.02647032987655578
+    },
+    {
+      "feature": "gdp_per_capita",
+      "importance_mean": 0.042783648872442584,
+      "importance_std": 0.015751239405525377
+    },
+    {
+      "feature": "military_spending_growth",
+      "importance_mean": 0.03576348756191369,
+      "importance_std": 0.021541107372058388
+    },
+    {
+      "feature": "cb_total_funding_lag1",
+      "importance_mean": 0.03135922148815697,
+      "importance_std": 0.012912396100434308
+    },
+    {
+      "feature": "rd_pct_gdp",
+      "importance_mean": 0.018896046482253334,
+      "importance_std": 0.012962580945974111
+    },
+    {
+      "feature": "military_spending",
+      "importance_mean": 0.01640280348635268,
+      "importance_std": 0.020433393181795823
+    },
+    {
+      "feature": "cb_total_funding_missing",
+      "importance_mean": 0.014449917898193726,
+      "importance_std": 0.013883032054037077
+    },
+    {
+      "feature": "cb_total_funding",
+      "importance_mean": 0.013403819809430551,
+      "importance_std": 0.014652609299264574
+    },
+    {
+      "feature": "cb_total_funding_lag1_missing",
+      "importance_mean": 0.013338385752178822,
+      "importance_std": 0.013883032054037079
+    },
+    {
+      "feature": "region",
+      "importance_mean": 0.011264390795792565,
+      "importance_std": 0.016180554704155786
+    },
+    {
+      "feature": "defense_gdp_ratio",
+      "importance_mean": 0.010151725898805806,
+      "importance_std": 0.02434234860602714
+    },
+    {
+      "feature": "ecosystem_startup_count",
+      "importance_mean": 0.009343889201854942,
+      "importance_std": 0.013611906925295307
+    },
+    {
+      "feature": "cb_startup_count_missing",
+      "importance_mean": 0.004358591383722877,
+      "importance_std": 0.015577435667743545
+    },
+    {
+      "feature": "cb_startup_count_lag1_missing",
+      "importance_mean": 0.0015277525037899053,
+      "importance_std": 0.01645493861057089
+    },
+    {
+      "feature": "ecosystem_funding_usd",
+      "importance_mean": 0.00031456799072988596,
+      "importance_std": 0.017081835917111234
+    },
+    {
+      "feature": "cb_funding_rounds_missing",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "rd_expenditure_eur_m",
+      "importance_mean": -0.00832603478480542,
+      "importance_std": 0.014455965232842021
+    },
+    {
+      "feature": "gdp_growth_pct",
+      "importance_mean": -0.030344063911541378,
+      "importance_std": 0.033594548889184284
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "panel_rows": 72690,
+  "panel_countries": 218,
+  "panel_regions": 5,
+  "panel_year_min": 1949,
+  "panel_year_max": 2013,
+  "startups_total": 2197,
+  "startups_countries": 62,
+  "startups_by_technology": [
+    {
+      "technologia": "Cybersecurity",
+      "liczba_firm": 854
+    },
+    {
+      "technologia": "Aerospace & Space",
+      "liczba_firm": 788
+    },
+    {
+      "technologia": "Sensors & Communications",
+      "liczba_firm": 441
+    },
+    {
+      "technologia": "Autonomous Systems & Robotics",
+      "liczba_firm": 66
+    },
+    {
+      "technologia": "AI & Decision Support",
+      "liczba_firm": 26
+    },
+    {
+      "technologia": "Defense Software",
+      "liczba_firm": 22
+    }
+  ],
+  "startups_by_region": [
+    {
+      "region": "Americas",
+      "liczba_firm": 1641
+    },
+    {
+      "region": "Europe",
+      "liczba_firm": 361
+    },
+    {
+      "region": "Asia",
+      "liczba_firm": 144
+    },
+    {
+      "region": "Middle East",
+      "liczba_firm": 48
+    },
+    {
+      "region": "Africa",
+      "liczba_firm": 3
+    }
+  ],
+  "normality_tests": [
+    {
+      "variable": "total_funding",
+      "grain": "panel",
+      "n_total": 240,
+      "n_tested": 240,
+      "shapiro_w": 0.3988378576982994,
+      "shapiro_p": 1.5388312048292569e-27,
+      "skewness": 4.582386642904342,
+      "kurtosis": 25.23430019159502,
+      "normal_at_0_05": false
+    },
+    {
+      "variable": "startup_count",
+      "grain": "panel",
+      "n_total": 551,
+      "n_tested": 551,
+      "shapiro_w": 0.43257499056893034,
+      "shapiro_p": 2.5442091364482233e-38,
+      "skewness": 4.107534736625037,
+      "kurtosis": 20.098062400975238,
+      "normal_at_0_05": false
+    },
+    {
+      "variable": "military_spending",
+      "grain": "kraj×rok",
+      "n_total": 6516,
+      "n_tested": 5000,
+      "shapiro_w": 0.1350417864909999,
+      "shapiro_p": 1.9017558425079874e-92,
+      "skewness": 10.373044241052451,
+      "kurtosis": 114.96936180823933,
+      "normal_at_0_05": false
+    },
+    {
+      "variable": "gdp_per_capita",
+      "grain": "kraj×rok",
+      "n_total": 9276,
+      "n_tested": 5000,
+      "shapiro_w": 0.4993585710784023,
+      "shapiro_p": 3.545092643816744e-80,
+      "skewness": 4.527390252274796,
+      "kurtosis": 30.60571478920589,
+      "normal_at_0_05": false
+    },
+    {
+      "variable": "rd_pct_gdp",
+      "grain": "kraj×rok",
+      "n_total": 1523,
+      "n_tested": 1523,
+      "shapiro_w": 0.8273576686131637,
+      "shapiro_p": 1.1258217450746301e-37,
+      "skewness": 1.4027105968040545,
+      "kurtosis": 1.289274814388282,
+      "normal_at_0_05": false
+    },
+    {
+      "variable": "conflict_intensity",
+      "grain": "kraj×rok",
+      "n_total": 2195,
+      "n_tested": 2195,
+      "shapiro_w": 0.025383077325300946,
+      "shapiro_p": 1.8975358567245325e-74,
+      "skewness": 44.40672449066223,
+      "kurtosis": 2035.4317136504428,
+      "normal_at_0_05": false
+    },
+    {
+      "variable": "ecosystem_startup_count",
+      "grain": "kraj×rok",
+      "n_total": 2007,
+      "n_tested": 2007,
+      "shapiro_w": 0.11182411447774847,
+      "shapiro_p": 1.6252342796199563e-70,
+      "skewness": 13.921485285454214,
+      "kurtosis": 218.26878892802466,
+      "normal_at_0_05": false
+    }
+  ],
+  "pearson_vs_spearman": [
+    {
+      "pair": "military_spending vs defense_funding_sum (kraj×rok)",
+      "n": 141,
+      "pearson_r": 0.76755410251345,
+      "pearson_p": 1.2422094978804394e-28,
+      "spearman_rho": 0.5663429451937243,
+      "spearman_p": 2.4922214803782465e-13
+    },
+    {
+      "pair": "conflict_intensity vs defense_funding_sum (kraj×rok)",
+      "n": 74,
+      "pearson_r": -0.12953057606279322,
+      "pearson_p": 0.27136013739241616,
+      "spearman_rho": -0.2745586225192694,
+      "spearman_p": 0.017917365797917903
+    },
+    {
+      "pair": "rd_pct_gdp vs defense_startup_sum (kraj×rok)",
+      "n": 223,
+      "pearson_r": 0.280916688348864,
+      "pearson_p": 2.0677139649832387e-05,
+      "spearman_rho": 0.29765835077357256,
+      "spearman_p": 6.098401101451747e-06
+    },
+    {
+      "pair": "ecosystem_startup_count vs defense_funding_sum (kraj×rok)",
+      "n": 142,
+      "pearson_r": 0.8564762701743602,
+      "pearson_p": 4.866303527801975e-42,
+      "spearman_rho": 0.5309114042863219,
+      "spearman_p": 1.0713934134058603e-11
+    }
+  ],
+  "hypothesis_tests": [
+    {
+      "name": "Kruskal–Wallis: total_funding wg technologii",
+      "statistic_label": "H",
+      "statistic": 11.904731372497405,
+      "n": 240,
+      "raw_p": 0.03611675793771299,
+      "holm_p": 0.07223351587542598,
+      "skipped": false,
+      "notes": "",
+      "group_ns": {
+        "AI & Decision Support": 6,
+        "Aerospace & Space": 74,
+        "Autonomous Systems & Robotics": 16,
+        "Cybersecurity": 80,
+        "Defense Software": 5,
+        "Sensors & Communications": 59
+      }
+    },
+    {
+      "name": "Kruskal–Wallis: total_funding wg regionu",
+      "statistic_label": "H",
+      "statistic": 40.097803442269175,
+      "n": 240,
+      "raw_p": 1.015839270817255e-08,
+      "holm_p": 6.09503562490353e-08,
+      "skipped": false,
+      "notes": "",
+      "group_ns": {
+        "Americas": 83,
+        "Asia": 29,
+        "Europe": 113,
+        "Middle East": 15
+      }
+    },
+    {
+      "name": "Chi-kwadrat: region × technologia (startups_clean)",
+      "statistic_label": "chi2",
+      "statistic": 30.26516967443479,
+      "n": 2197,
+      "raw_p": 0.06566939116709264,
+      "holm_p": 0.07223351587542598,
+      "skipped": false,
+      "notes": "dof=20; min_expected=0.03 (14 komórek <5 — przybliżenie ostrożne)",
+      "group_ns": {}
+    },
+    {
+      "name": "Chi-kwadrat: technologia × ujawnienie finansowania (startups_clean)",
+      "statistic_label": "chi2",
+      "statistic": 18.44950513042736,
+      "n": 2197,
+      "raw_p": 0.0024327367532302243,
+      "holm_p": 0.009730947012920897,
+      "skipped": false,
+      "notes": "dof=5; min_expected=7.86",
+      "group_ns": {}
+    },
+    {
+      "name": "Spearman: military_spending vs defense_funding_sum (kraj×rok)",
+      "statistic_label": "rho",
+      "statistic": 0.5663429451937243,
+      "n": 141,
+      "raw_p": 2.4922214803782465e-13,
+      "holm_p": 1.993777184302597e-12,
+      "skipped": false,
+      "notes": "Agregat kraj×rok; współwystępowanie w próbie",
+      "group_ns": {}
+    },
+    {
+      "name": "Spearman: military_spending vs defense_startup_sum (kraj×rok)",
+      "statistic_label": "rho",
+      "statistic": 0.5959596217791744,
+      "n": 343,
+      "raw_p": 2.3356902140634488e-34,
+      "holm_p": 2.102121192657104e-33,
+      "skipped": false,
+      "notes": "Agregat kraj×rok",
+      "group_ns": {}
+    },
+    {
+      "name": "Spearman: conflict_intensity vs defense_funding_sum (kraj×rok)",
+      "statistic_label": "rho",
+      "statistic": -0.2745586225192694,
+      "n": 74,
+      "raw_p": 0.017917365797917903,
+      "holm_p": 0.05375209739375371,
+      "skipped": false,
+      "notes": "Agregat kraj×rok; brak interpretacji przyczynowej",
+      "group_ns": {}
+    },
+    {
+      "name": "Spearman: rd_pct_gdp vs defense_startup_sum (kraj×rok)",
+      "statistic_label": "rho",
+      "statistic": 0.29765835077357256,
+      "n": 223,
+      "raw_p": 6.098401101451747e-06,
+      "holm_p": 3.0492005507258734e-05,
+      "skipped": false,
+      "notes": "World Bank R&D % PKB; agregat kraj×rok",
+      "group_ns": {}
+    },
+    {
+      "name": "Spearman: ecosystem_startup_count vs defense_funding_sum (kraj×rok)",
+      "statistic_label": "rho",
+      "statistic": 0.5309114042863219,
+      "n": 142,
+      "raw_p": 1.0713934134058603e-11,
+      "holm_p": 7.499753893841022e-11,
+      "skipped": false,
+      "notes": "Ekosystem ogółem (CB+YC) vs finansowanie Defense Tech",
+      "group_ns": {}
+    }
+  ]
+}

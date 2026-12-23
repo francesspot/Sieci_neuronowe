@@ -1,0 +1,7 @@
+report/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+outputs/*.log
+_stare/

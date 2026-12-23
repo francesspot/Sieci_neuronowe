@@ -1,0 +1,135 @@
+project:
+  name: Defense Tech Investment Intelligence
+  root: .
+
+paths:
+  files:
+    final_dataset: data/processed/final_dataset.csv
+  outputs:
+    charts: outputs/charts
+    models: outputs/models
+
+logging:
+  level: INFO
+  file: outputs/pipeline.log
+
+# Automatic and manual data acquisition (python main.py --step download).
+acquisition:
+  metadata_path: data/raw/metadata.json
+  report_path: report/data_availability.md
+  user_agent: "DefenseTechInvestmentIntelligence/0.1 (research; local project)"
+  sources:
+    kaggle_startup_investments:
+      mode: automatic
+      dataset_version: "Crunchbase 2013 Snapshot (Kaggle: justinas/startup-investments)"
+      source_url: https://www.kaggle.com/api/v1/datasets/download/justinas/startup-investments
+      source_page: https://www.kaggle.com/datasets/justinas/startup-investments
+      license: "CC BY 4.0 (Kaggle dataset page); dane © 2013 Crunchbase, atrybucja według warunków Kaggle."
+      local_path: data/raw/manual/kaggle_startup_investments.zip
+      extract_dir: data/raw/manual/kaggle_startup_investments
+      expected_csv_name: objects.csv
+      required_columns:
+        - id
+        - entity_type
+        - name
+        - category_code
+        - country_code
+        - founded_at
+    kaggle_yc_companies:
+      mode: automatic
+      dataset_version: "Y Combinator Companies Directory (Kaggle: sauravdas101/yc-companies)"
+      source_url: https://www.kaggle.com/api/v1/datasets/download/sauravdas101/yc-companies
+      source_page: https://www.kaggle.com/datasets/sauravdas101/yc-companies
+      license: "CC0 / Public Domain (Kaggle dataset page; YC public company directory)"
+      local_path: data/raw/yc/yc-companies.zip
+      extract_dir: data/raw/yc
+      expected_csv_name: yc_companies.csv
+      required_columns:
+        - id
+        - name
+        - batch
+        - industries
+        - one_liner
+        - long_description
+        - regions
+    world_bank_macro:
+      mode: automatic
+      dataset_version: "World Bank Open Data API v2 (WDI: NY.GDP.MKTP.CD, NY.GDP.PCAP.CD, NY.GDP.MKTP.KD.ZG, SP.POP.TOTL, GB.XPD.RSDV.GD.ZS; 1960–2025)"
+      source_url: https://api.worldbank.org/v2/country/all/indicator
+      source_page: https://data.worldbank.org/
+      license: "CC BY 4.0 (World Bank Open Data)"
+      local_path: data/raw/world_bank/world_bank_macro.csv
+      required_columns:
+        - country_iso3
+        - year
+        - gdp_usd
+        - gdp_per_capita
+        - gdp_growth_pct
+        - population
+        - rd_pct_gdp
+    nato_def_exp:
+      mode: automatic
+      dataset_version: "Defence Expenditure of NATO Countries (2014–2026e)"
+      source_url: https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2026-en.xlsx
+      source_page: https://www.nato.int/cps/en/natohq/topics_49198.htm
+      license: "NATO Public Diplomacy Division — official public statistics with attribution"
+      local_path: data/raw/nato/def-exp-2026-en.xlsx
+    us_defense_tech_startups:
+      mode: automatic
+      dataset_version: "Directory verified 14 November 2026 (publisher statement)"
+      source_url: https://www.americadefensetech.com/data/us-defense-tech-startups.csv
+      source_page: https://www.americadefensetech.com/about
+      license: "CC BY 4.0; atrybucja: America Defense Tech — https://www.americadefensetech.com"
+      local_path: data/raw/us_defense_tech_startups.csv
+      required_columns:
+        - name
+        - website
+        - state
+        - city
+        - sector
+        - founded
+        - total_funding
+        - last_round
+        - valuation
+        - status
+        - profile_url
+    sipri_milex:
+      mode: automatic
+      dataset_version: "SIPRI-Milex-data-1949-2025_v1.2, revised 27 April 2026"
+      doi: https://doi.org/10.55163/CQGC9685
+      source_url: https://www.sipri.org/sites/default/files/SIPRI-Milex-data-1949-2025_v1.2.xlsx
+      source_page: https://www.sipri.org/databases/milex
+      license: "SIPRI — cytowanie wymagane; użycie komercyjne wymaga autoryzacji (https://www.sipri.org/about/terms-and-conditions)"
+      local_path: data/raw/SIPRI-Milex-data-1949-2025_v1.2.xlsx
+    ucdp_ged:
+      mode: automatic
+      dataset_version: "26.1"
+      source_url: https://ucdp.uu.se/downloads/ged/ged261-csv.zip
+      source_page: https://ucdp.uu.se/downloads/
+      codebook_url: https://ucdp.uu.se/downloads/ged/ged261.pdf
+      license: "CC BY 4.0"
+      local_path: data/raw/ucdp/ged261-csv.zip
+      extract_dir: data/raw/ucdp
+      expected_csv_name: GEDEvent_v26_1.csv
+      required_columns:
+        - id
+        - year
+        - type_of_violence
+        - country
+        - region
+        - date_start
+        - best
+        - latitude
+        - longitude
+    eurostat_rd_e_gerdreg:
+      mode: automatic
+      dataset_version: "Eurostat rd_e_gerdreg (DOI 10.2908/RD_E_GERDREG)"
+      doi: https://doi.org/10.2908/RD_E_GERDREG
+      source_url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/rd_e_gerdreg?format=SDMX-CSV&compressed=true
+      source_page: https://ec.europa.eu/eurostat/databrowser/product/page/rd_e_gerdreg
+      license: "Eurostat reuse policy — free reuse with attribution (https://ec.europa.eu/eurostat/about/policies/copyright)"
+      local_path: data/raw/eurostat/rd_e_gerdreg.sdmx.csv.gz
+      required_column_groups:
+        geo: ["geo", "GEO", "REF_AREA"]
+        time: ["TIME_PERIOD", "time", "TIME"]
+        value: ["OBS_VALUE", "value", "OBS"]

@@ -1,0 +1,63 @@
+{
+  "reliable": true,
+  "failed_conditions": [],
+  "random_state": 42,
+  "quantile": 0.75,
+  "threshold": 43766114.0,
+  "horizon_years": 2,
+  "model_window": [
+    2004,
+    2011
+  ],
+  "train_years": [
+    2004,
+    2005,
+    2006,
+    2007,
+    2008
+  ],
+  "test_years": [
+    2009,
+    2010,
+    2011
+  ],
+  "n_train": 120,
+  "n_test": 72,
+  "train_class_counts": {
+    "0": 90,
+    "1": 30
+  },
+  "test_class_counts": {
+    "0": 55,
+    "1": 17
+  },
+  "active_regions": [
+    "Americas",
+    "Asia",
+    "Europe",
+    "Middle East"
+  ],
+  "feature_names": [
+    "region",
+    "technology",
+    "cb_startup_count",
+    "cb_funding_rounds",
+    "cb_total_funding",
+    "cb_startup_count_lag1",
+    "cb_total_funding_lag1",
+    "ecosystem_startup_count",
+    "ecosystem_funding_usd",
+    "military_spending",
+    "military_spending_growth",
+    "defense_gdp_ratio",
+    "gdp_per_capita",
+    "gdp_growth_pct",
+    "rd_pct_gdp",
+    "rd_expenditure_eur_m",
+    "cb_startup_count_missing",
+    "cb_funding_rounds_missing",
+    "cb_total_funding_missing",
+    "cb_startup_count_lag1_missing",
+    "cb_total_funding_lag1_missing"
+  ]
+}
