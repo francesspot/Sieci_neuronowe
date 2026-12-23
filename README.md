@@ -17,10 +17,33 @@ Dwa projekty klasyfikacji binarnej, zrobione w parze: Franciszek Pora i [Jakub K
 
 ## 📦 Dane
 
-Zbiorów danych nie ma w repozytorium:
+**Sieć głęboka**
 
-- `Siec_gleboka`: pobierz [CIFAKE z Kaggle](https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images) i rozpakuj do `Siec_gleboka/CIFAKE` (foldery `train` i `test`),
-- `Siec_plytka`: opis źródeł i pobierania jest w [README projektu](Siec_plytka/README.md).
+| Zbiór | Co zawiera |
+|---|---|
+| [CIFAKE](https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images) (Kaggle) | 120 000 obrazów 32×32: prawdziwe zdjęcia z CIFAR-10 i obrazy wygenerowane przez Stable Diffusion, po połowie |
+
+**Sieć płytka**
+
+| Zbiór | Do czego użyty |
+|---|---|
+| [Crunchbase 2013 Snapshot](https://www.kaggle.com/datasets/justinas/startup-investments) (Kaggle) | firmy i rundy finansowania, główne źródło |
+| [Y Combinator Companies](https://www.kaggle.com/datasets/sauravdas101/yc-companies) (Kaggle) | razem z Crunchbase: wielkość całego rynku startupów |
+| [SIPRI Milex](https://www.sipri.org/databases/milex) | wydatki wojskowe państw |
+| [World Bank](https://data.worldbank.org/) | PKB na mieszkańca, wzrost PKB, udział B+R w PKB |
+| [Eurostat `rd_e_gerdreg`](https://ec.europa.eu/eurostat/databrowser/product/page/rd_e_gerdreg) | wydatki na badania i rozwój |
+| [UCDP GED](https://ucdp.uu.se/downloads/) | konflikty zbrojne, tylko w analizie statystycznej |
+
+Skrypty pobierają też dane [NATO](https://www.nato.int/cps/en/natohq/topics_49198.htm) i [America Defense Tech](https://www.americadefensetech.com/about), ale nie ma ich w analizie ani w modelach.
+
+Zbiorów nie ma w repozytorium:
+
+- `Siec_gleboka`: pobierz CIFAKE i rozpakuj do `Siec_gleboka/CIFAKE` (foldery `train` i `test`),
+- `Siec_plytka`: pobieranie, wersje i licencje są opisane w [README projektu](Siec_plytka/README.md).
+
+## 🛠️ Technologie
+
+Python · TensorFlow / Keras · scikit-learn · NumPy · pandas · SciPy · Matplotlib · seaborn · Pillow · Jupyter
 
 ## 🚀 Uruchomienie
 
